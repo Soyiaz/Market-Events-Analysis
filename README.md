@@ -1,61 +1,82 @@
-# Brent Oil Market Events Analysis
+**Brent Oil Market Analysis**
 
-## Project Overview
+Overview
+This project examines the influence of significant geopolitical events, OPEC decisions, and economic shocks on Brent oil prices, aiming to derive statistically robust insights relevant to oil market business goals.
+Goals
 
-This project analyzes how major geopolitical events, OPEC decisions, and economic shocks affect Brent oil prices. The goal is to extract statistically significant insights that are valuable for oil market business decisions.
+Establish Data Analysis Workflow
+Comprehend Model and Data
+Generate Statistically Valid Insights
 
-## Objectives
+*🧠 Analysis Framework*
 
-1. **Establish data analysis workflow**
-2. **Comprehend model and data structure**
-3. **Generate statistically valid business insights**
+Data Analysis Workflow:
 
-### Analysis Foundation
+Defined the process for analyzing Brent oil prices.
+Compiled a dataset of key oil market events, including start dates and details.
+Clarified assumptions and limitations, distinguishing correlation from causation.
+Selected media channels and formats for sharing results with stakeholders.
 
-- **Data Analysis Workflow:**
-  - Defined systematic steps for analyzing Brent oil price data
-  - Compiled comprehensive dataset of major oil market events with dates and descriptions
-  - Identified analysis assumptions and limitations, emphasizing correlation vs. causation
-  - Determined communication channels and formats for stakeholder reporting
 
-- **Model and Data Understanding:**
-  - Reviewed relevant literature to understand project concepts and methodologies
-  - Analyzed Brent oil price time series characteristics, including trends and stationarity
-  - Explained change point models for detecting structural breaks in price patterns and their expected outputs
+*Model and Data Comprehension:*
 
-### Change Point Analysis and Insights
+Studied references to understand relevant concepts and models.
+Examined time series characteristics of Brent oil prices, focusing on trends and stationarity.
+Described the role of change point models in detecting structural shifts in price fluctuations, highlighting expected outcomes and limitations.
 
-#### Primary Analysis
 
-- **Change Point Model Implementation:** 
-  - Applied Bayesian Change Point detection using PyMC3 to identify significant structural breaks in Brent oil prices
-  
-- **Change Point Identification:**
-  - Interpreted model results to determine probable dates of significant price behavior changes
 
-- **Causal Association:**
-  - Correlated detected change points with researched events to develop hypotheses about price shift triggers
+Change Point Analysis and Insights
+Core Analysis (Required)
 
-- **Impact Quantification:**
-  - Measured quantitative effects of events linked to change points (e.g., average daily price movements)
+Change Point Model Implementation:
 
-#### Future Enhancements
+Utilized a Bayesian Change Point detection model with PyMC3 to pinpoint significant structural shifts in Brent oil price data.
 
-- **Advanced Analysis:**
-  - Integrate additional data sources (GDP, inflation rates)
-  - Implement sophisticated models like VAR or Markov-Switching for dynamic relationship analysis
 
-### Interactive Dashboard Development
+Change Point Identification:
 
-**Planned Implementation:**
+Analyzed model outputs to identify likely dates of notable price behavior changes.
 
-- **Dashboard Application:**
-  - Develop Flask backend to serve analysis results
-  - Create React frontend with interactive visualizations and user-friendly interfaces
 
-**Technical Architecture:**
-- **Backend (Flask):**
-  - Build APIs for data access and potential real-time updates
-  
-- **Frontend (React):**
-  - Design interactive features for exploring event-price correlations with filtering and date range selection capabilities
+Linking Changes to Causes:
+
+Correlated detected change points with documented events to hypothesize triggers for price shifts.
+
+
+Impact Quantification:
+
+Measured the quantitative effects of events tied to change points (e.g., average daily price changes).
+
+
+
+Interactive Dashboard Development
+🔧 Backend (Flask)
+
+Developed a modular Flask backend using Blueprints.
+Created API endpoints to deliver analysis results:
+/api/oil-prices: Provides historical Brent oil price data.
+/api/events: Supplies major political and economic events impacting oil markets.
+/api/log-returns: Offers precomputed log return values for Brent oil prices.
+/api/summary-stats: Returns statistical summaries of price trends.
+
+
+Ensured consistent, structured JSON responses for frontend compatibility.
+
+💻 Frontend (React + Vite)
+
+Built a React-based dashboard to visualize Flask backend data.
+Developed interactive components:
+BrentOilChart: Displays monthly Brent oil prices using recharts.
+LogReturnsChart: Shows log returns over time.
+EventsList: Lists significant events influencing oil prices.
+SummaryStats: Presents key statistical summaries.
+
+
+Designed a responsive, user-friendly interface with clean styling and structured components.
+Integrated APIs using axios and visualized data with recharts for interactive, responsive charts.
+
+🧠 Results
+
+The dashboard enables users to explore oil price trends and their alignment with major events.
+Data flows seamlessly from a centralized Flask backend to a modern React frontend, facilitating intuitive interaction and insight discovery.
